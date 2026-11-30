@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-11-30T00:00:23.112Z",
+  "lastPoll": "2026-11-30T02:15:21.103Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -443,7 +443,8 @@
   "lastDigestDate": "2026-11-30",
   "classNotified": {
     "2026-11-28|Understanding the Self|13:30": "2026-11-28T02:30:20.826Z",
-    "2026-11-28|Philippine Popular Culture|16:30": "2026-11-28T06:30:24.074Z"
+    "2026-11-28|Philippine Popular Culture|16:30": "2026-11-28T06:30:24.074Z",
+    "2026-11-30|PE / PATHFIT 1|13:00": "2026-11-30T02:15:21.103Z"
   },
   "lastScrapeNudge": "2026-11-29T00:00:22.273Z"
 }
