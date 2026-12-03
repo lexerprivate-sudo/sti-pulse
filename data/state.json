@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-03T00:00:27.902Z",
+  "lastPoll": "2026-12-03T06:00:26.979Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -197,6 +197,11 @@
       "title": "07 Laboratory Exercise 2 - ARG",
       "due": "2026-12-05T17:00:00+08:00",
       "firstSeen": "2026-12-01T11:30:26.640Z"
+    },
+    "AssignmentEvent-60462734": {
+      "title": "A Semester to Remember",
+      "due": "2026-12-09T23:59:00+08:00",
+      "firstSeen": "2026-12-03T06:00:26.979Z"
     }
   },
   "assignments": [
