@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-06T00:15:25.326Z",
+  "lastPoll": "2026-12-06T10:45:20.610Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -202,6 +202,11 @@
       "title": "A Semester to Remember",
       "due": "2026-12-08T23:59:00+08:00",
       "firstSeen": "2026-12-03T06:00:26.979Z"
+    },
+    "AssignmentEvent-58626941": {
+      "title": "Prelim Journal Dropbox",
+      "due": "2027-01-06T23:59:00+08:00",
+      "firstSeen": "2026-12-06T10:45:20.610Z"
     }
   },
   "assignments": [
