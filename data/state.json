@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-06T16:00:26.506Z",
+  "lastPoll": "2026-12-07T00:00:24.518Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -465,7 +465,7 @@
     }
   ],
   "termEnd": "2026-12-12T23:59:00+08:00",
-  "lastDigestDate": "2026-12-06",
+  "lastDigestDate": "2026-12-07",
   "classNotified": {
     "2026-12-05|Understanding the Self|13:30": "2026-12-05T02:30:21.905Z",
     "2026-12-05|Philippine Popular Culture|16:30": "2026-12-05T05:30:24.010Z"
