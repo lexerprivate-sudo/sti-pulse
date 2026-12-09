@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-09T16:00:30.097Z",
+  "lastPoll": "2026-12-09T22:45:23.543Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -200,7 +200,7 @@
     },
     "AssignmentEvent-60462734": {
       "title": "A Semester to Remember",
-      "due": "2026-12-08T23:59:00+08:00",
+      "due": "2026-12-10T12:59:00+08:00",
       "firstSeen": "2026-12-03T06:00:26.979Z"
     },
     "AssignmentEvent-58626941": {
