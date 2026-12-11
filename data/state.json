@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-11T00:00:22.848Z",
+  "lastPoll": "2026-12-11T04:00:24.241Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -474,7 +474,8 @@
   "classNotified": {
     "2026-12-09|Purposive Communication|15:00": "2026-12-09T04:00:22.816Z",
     "2026-12-09|Euthenics 1|18:00": "2026-12-09T07:00:28.066Z",
-    "2026-12-10|The Contemporary World|18:00": "2026-12-10T07:00:29.329Z"
+    "2026-12-10|The Contemporary World|18:00": "2026-12-10T07:00:29.329Z",
+    "2026-12-11|Intro to Computing|15:00": "2026-12-11T04:00:24.241Z"
   },
   "lastScrapeNudge": "2026-11-29T00:00:22.273Z"
 }
