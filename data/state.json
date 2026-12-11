@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-11T04:00:24.241Z",
+  "lastPoll": "2026-12-11T06:15:21.983Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -217,6 +217,11 @@
       "title": "DIGITAL ADVOCACY PLAN FINALS",
       "due": "2026-12-07T23:59:00+08:00",
       "firstSeen": "2026-12-07T08:30:26.257Z"
+    },
+    "AssignmentEvent-58569176": {
+      "title": "07 Activity 1",
+      "due": "2026-12-15T00:00:00+08:00",
+      "firstSeen": "2026-12-11T06:15:21.983Z"
     }
   },
   "assignments": [
