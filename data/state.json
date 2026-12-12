@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-11T16:00:28.748Z",
+  "lastPoll": "2026-12-12T00:00:24.778Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -480,7 +480,7 @@
     }
   ],
   "termEnd": "2026-12-18T23:59:00+08:00",
-  "lastDigestDate": "2026-12-11",
+  "lastDigestDate": "2026-12-12",
   "classNotified": {
     "2026-12-10|The Contemporary World|18:00": "2026-12-10T07:00:29.329Z",
     "2026-12-11|Intro to Computing|15:00": "2026-12-11T04:00:24.241Z",
