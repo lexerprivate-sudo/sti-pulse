@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-12T02:30:23.383Z",
+  "lastPoll": "2026-12-12T05:30:24.096Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -485,7 +485,8 @@
     "2026-12-10|The Contemporary World|18:00": "2026-12-10T07:00:29.329Z",
     "2026-12-11|Intro to Computing|15:00": "2026-12-11T04:00:24.241Z",
     "2026-12-11|Intro to Computing — lab|17:30": "2026-12-11T06:30:24.067Z",
-    "2026-12-12|Understanding the Self|13:30": "2026-12-12T02:30:23.383Z"
+    "2026-12-12|Understanding the Self|13:30": "2026-12-12T02:30:23.383Z",
+    "2026-12-12|Philippine Popular Culture|16:30": "2026-12-12T05:30:24.096Z"
   },
   "lastScrapeNudge": "2026-11-29T00:00:22.273Z"
 }
