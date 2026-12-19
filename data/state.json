@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-19T04:26:27.994Z",
+  "lastPoll": "2026-12-19T19:19:57.654Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -482,7 +482,6 @@
   "termEnd": "2026-12-18T23:59:00+08:00",
   "lastDigestDate": "2026-12-19",
   "classNotified": {
-    "2026-12-17|The Contemporary World|18:00": "2026-12-17T08:55:10.221Z",
     "2026-12-18|Intro to Computing — lab|17:30": "2026-12-18T09:16:28.557Z",
     "2026-12-19|Understanding the Self|13:30": "2026-12-19T04:26:27.994Z"
   },
