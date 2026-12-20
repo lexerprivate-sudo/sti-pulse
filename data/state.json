@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-20T01:22:10.901Z",
+  "lastPoll": "2026-12-20T17:47:29.414Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -482,7 +482,6 @@
   "termEnd": "2026-12-18T23:59:00+08:00",
   "lastDigestDate": "2026-12-20",
   "classNotified": {
-    "2026-12-18|Intro to Computing — lab|17:30": "2026-12-18T09:16:28.557Z",
     "2026-12-19|Understanding the Self|13:30": "2026-12-19T04:26:27.994Z"
   },
   "lastScrapeNudge": "2026-12-13T00:00:23.630Z"
