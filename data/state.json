@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-21T06:23:32.072Z",
+  "lastPoll": "2026-12-21T22:55:43.056Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -482,7 +482,6 @@
   "termEnd": "2026-12-18T23:59:00+08:00",
   "lastDigestDate": "2026-12-21",
   "classNotified": {
-    "2026-12-19|Understanding the Self|13:30": "2026-12-19T04:26:27.994Z",
     "2026-12-21|NSTP 1|16:00": "2026-12-21T06:23:32.072Z"
   },
   "lastScrapeNudge": "2026-12-13T00:00:23.630Z"
