@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-26T01:30:04.414Z",
+  "lastPoll": "2026-12-26T07:46:15.528Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -483,7 +483,8 @@
   "lastDigestDate": "2026-12-26",
   "classNotified": {
     "2026-12-24|The Contemporary World|18:00": "2026-12-24T09:26:15.226Z",
-    "2026-12-25|Intro to Computing — lab|17:30": "2026-12-25T08:43:54.030Z"
+    "2026-12-25|Intro to Computing — lab|17:30": "2026-12-25T08:43:54.030Z",
+    "2026-12-26|Philippine Popular Culture|16:30": "2026-12-26T07:46:15.528Z"
   },
   "lastScrapeNudge": "2026-12-13T00:00:23.630Z"
 }
