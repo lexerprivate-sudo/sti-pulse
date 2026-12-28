@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2026-12-28T00:51:55.495Z",
+  "lastPoll": "2026-12-28T07:51:24.835Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -482,7 +482,8 @@
   "termEnd": "2026-12-18T23:59:00+08:00",
   "lastDigestDate": "2026-12-28",
   "classNotified": {
-    "2026-12-26|Philippine Popular Culture|16:30": "2026-12-26T07:46:15.528Z"
+    "2026-12-26|Philippine Popular Culture|16:30": "2026-12-26T07:46:15.528Z",
+    "2026-12-28|NSTP 1|16:00": "2026-12-28T07:51:24.835Z"
   },
   "lastScrapeNudge": "2026-12-27T02:23:55.535Z"
 }
