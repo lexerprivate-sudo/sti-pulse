@@ -1,5 +1,5 @@
 {
-  "lastPoll": "2027-01-01T17:40:18.050Z",
+  "lastPoll": "2027-01-02T03:11:04.053Z",
   "lastError": null,
   "lastAck": 1794671069472,
   "seen": {
@@ -480,9 +480,10 @@
     }
   ],
   "termEnd": "2026-12-18T23:59:00+08:00",
-  "lastDigestDate": "2027-01-01",
+  "lastDigestDate": "2027-01-02",
   "classNotified": {
-    "2027-01-01|Intro to Computing — lab|17:30": "2027-01-01T09:27:52.519Z"
+    "2027-01-01|Intro to Computing — lab|17:30": "2027-01-01T09:27:52.519Z",
+    "2027-01-02|Understanding the Self|13:30": "2027-01-02T03:11:04.053Z"
   },
   "lastScrapeNudge": "2026-12-27T02:23:55.535Z"
 }
